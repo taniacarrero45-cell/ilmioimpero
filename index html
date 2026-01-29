@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>LA MIA ARENA - REGINA</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #050505; color: #eee; font-family: 'Segoe UI', Tahoma, sans-serif; height: 100vh; display: flex; }
+        
+        /* Colonna SX - Stanze e Utenti */
+        #sidebar { width: 250px; background: #111; border-right: 2px solid #ff00ff; display: flex; flex-direction: column; }
+        
+        /* Colonna Centrale - Chat */
+        #main { flex: 1; display: flex; flex-direction: column; background: #000; }
+        
+        /* Colonna DX - Webcam e Multimedia */
+        #right-panel { width: 300px; background: #111; border-left: 2px solid #00f2ff; padding: 10px; }
+
+        /* Titoli e Intestazioni */
+        .header { padding: 15px; background: #1a1a1a; text-align: center; font-weight: bold; color: #ff00ff; border-bottom: 1px solid #333; }
+        
+        /* Area Messaggi */
+        #chat-box { flex: 1; padding: 20px; overflow-y: auto; background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://www.transparenttextures.com/patterns/dark-matter.png'); }
+        
+        /* Input per scrivere */
+        .input-area { padding: 15px; background: #1a1a1a; display: flex; gap: 10px; }
+        input { flex: 1; padding: 10px; border-radius: 5px; border: 1px solid #444; background: #222; color: #fff; }
+        button { padding: 10px 20px; background: #ff00ff; border: none; color: white; border-radius: 5px; cursor: pointer; font-weight: bold; }
+
+        /* Box Webcam */
+        .cam-placeholder { width: 100%; aspect-ratio: 4/3; background: #222; margin-bottom: 10px; border: 1px solid #333; display: flex; align-items: center; justify-content: center; color: #555; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <div id="sidebar">
+        <div class="header">👑 STANZE</div>
+        <div style="padding:15px;">
+            <div style="color: gold; margin-bottom: 10px;">● Stanza della Boss</div>
+            <div style="color: #ccc; margin-bottom: 10px;">● Area Relax</div>
+            <div style="color: #ccc;">● Karaoke Party</div>
+        </div>
+        <div class="header" style="margin-top:auto; border-top: 1px solid #333;">UTENTI (1)</div>
+        <div style="padding:15px; color: gold; font-weight: bold;">⭐ BOSS (Tu)</div>
+    </div>
+
+    <div id="main">
+        <div class="header" style="color: #fff;">BENVENUTI NELL'ARENA</div>
+        <div id="chat-box">
+            <p style="color: #888; text-align: center;">-- Inizio della cronologia --</p>
+        </div>
+        <div class="input-area">
+            <input type="text" id="msg" placeholder="Scrivi alla Boss...">
+            <button>INVIA</button>
+        </div>
+    </div>
+
+    <div id="right-panel">
+        <div class="header" style="color: #00f2ff; margin-bottom: 15px;">WEBCAM</div>
+        <div class="cam-placeholder">Tua Webcam (Off)</div>
+        <div class="cam-placeholder">Amico 1 (Off)</div>
+        <div class="header" style="color: #00f2ff; margin-top: 20px;">MUSIC PLAYER</div>
+        <div style="background: #222; height: 50px; border-radius: 5px; margin-top: 10px; display: flex; align-items: center; justify-content: center; font-size: 12px;">Nessuna traccia in riproduzione</div>
+    </div>
+
+</body>
+</html>
